@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Aviation Quiz - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Background Video -->
+  <video autoplay muted loop id="bgVideo">
+    <source src="aircraft.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <div class="home-container">
+    <h1>✈️ Aviation Quiz App</h1>
+    <p>Test your aviation knowledge with timed quizzes and track your progress!</p>
+
+    <div class="slider-container">
+      <label for="numQuestions">Select number of questions: </label>
+      <input type="range" id="numQuestions" min="5" max="50" value="10" step="5">
+      <span id="numDisplay">10</span>
+    </div>
+
+    <button id="startBtn" class="start-btn">Start Quiz</button>
+  </div>
+
+  <script>
+    const slider = document.getElementById("numQuestions");
+    const numDisplay = document.getElementById("numDisplay");
+    const startBtn = document.getElementById("startBtn");
+
+    slider.addEventListener("input", () => {
+      numDisplay.textContent = slider.value;
+    });
+
+    startBtn.addEventListener("click", () => {
+      localStorage.setItem("quizLength", slider.value);
+      window.location.href = "quiz.html";
+    });
+  </script>
+</body>
+</html>

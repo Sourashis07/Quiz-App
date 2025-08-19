@@ -1,0 +1,305 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "What does the acronym 'ATC' stand for in aviation?",
+      "options": ["Air Traffic Control", "Aircraft Technical Check", "Altitude Test Clearance", "Automatic Thrust Control"],
+      "answer": "Air Traffic Control"
+    },
+    {
+      "id": 2,
+      "question": "Which part of the airplane generates lift?",
+      "options": ["Engines", "Fuselage", "Wings", "Tail"],
+      "answer": "Wings"
+    },
+    {
+      "id": 3,
+      "question": "What is the primary function of the rudder?",
+      "options": ["Control pitch", "Control yaw", "Control roll", "Increase lift"],
+      "answer": "Control yaw"
+    },
+    {
+      "id": 4,
+      "question": "Which of the following is a secondary flight control?",
+      "options": ["Ailerons", "Elevators", "Flaps", "Rudder"],
+      "answer": "Flaps"
+    },
+    {
+      "id": 5,
+      "question": "What is the speed of sound at sea level approximately?",
+      "options": ["343 m/s", "299 m/s", "400 m/s", "150 m/s"],
+      "answer": "343 m/s"
+    },
+    {
+      "id": 6,
+      "question": "Which instrument indicates the aircraft's altitude?",
+      "options": ["Altimeter", "Airspeed Indicator", "Vertical Speed Indicator", "Gyroscope"],
+      "answer": "Altimeter"
+    },
+    {
+      "id": 7,
+      "question": "What is a black box in aviation used for?",
+      "options": ["Fuel storage", "Flight data and voice recording", "Emergency oxygen supply", "Navigation"],
+      "answer": "Flight data and voice recording"
+    },
+    {
+      "id": 8,
+      "question": "Which layer of the atmosphere do most commercial airplanes fly in?",
+      "options": ["Troposphere", "Stratosphere", "Mesosphere", "Thermosphere"],
+      "answer": "Stratosphere"
+    },
+    {
+      "id": 9,
+      "question": "What is the ICAO phonetic alphabet word for the letter 'Q'?",
+      "options": ["Queen", "Quest", "Quebec", "Quantum"],
+      "answer": "Quebec"
+    },
+    {
+      "id": 10,
+      "question": "What is the primary function of flaps on an aircraft wing?",
+      "options": ["Reduce drag", "Increase lift during takeoff and landing", "Control yaw", "Stabilize pitch"],
+      "answer": "Increase lift during takeoff and landing"
+    },
+    {
+      "id": 11,
+      "question": "Which gas is commonly used in aircraft tires?",
+      "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Helium"],
+      "answer": "Nitrogen"
+    },
+    {
+      "id": 12,
+      "question": "What does VFR stand for in aviation?",
+      "options": ["Visual Flight Rules", "Vertical Flight Regulation", "Variable Fuel Ratio", "Vector Flight Route"],
+      "answer": "Visual Flight Rules"
+    },
+    {
+      "id": 13,
+      "question": "Which part of the aircraft houses the cockpit?",
+      "options": ["Fuselage", "Wings", "Tail", "Landing Gear"],
+      "answer": "Fuselage"
+    },
+    {
+      "id": 14,
+      "question": "Which type of aircraft engine is most commonly used in commercial aviation?",
+      "options": ["Piston engine", "Turboprop engine", "Turbofan engine", "Ramjet engine"],
+      "answer": "Turbofan engine"
+    },
+    {
+      "id": 15,
+      "question": "What does 'stall' mean in aviation?",
+      "options": ["Engine failure", "Loss of lift due to high angle of attack", "Landing gear malfunction", "Navigation error"],
+      "answer": "Loss of lift due to high angle of attack"
+    },
+    {
+      "id": 16,
+      "question": "What is the purpose of an aircraft transponder?",
+      "options": ["Provide cabin pressure", "Transmit identification and altitude to ATC", "Measure airspeed", "Control flaps"],
+      "answer": "Transmit identification and altitude to ATC"
+    },
+    {
+      "id": 17,
+      "question": "Which country developed the Concorde supersonic passenger jet along with the UK?",
+      "options": ["Germany", "France", "USA", "Russia"],
+      "answer": "France"
+    },
+    {
+      "id": 18,
+      "question": "What is the force opposing thrust in an aircraft?",
+      "options": ["Lift", "Weight", "Drag", "Gravity"],
+      "answer": "Drag"
+    },
+    {
+      "id": 19,
+      "question": "What is the maximum speed of sound called?",
+      "options": ["Mach 1", "Mach 2", "Mach 3", "Mach Infinity"],
+      "answer": "Mach 1"
+    },
+    {
+      "id": 20,
+      "question": "Which famous aircraft is also known as the 'Dreamliner'?",
+      "options": ["Airbus A350", "Boeing 747", "Boeing 787", "Concorde"],
+      "answer": "Boeing 787"
+    },
+    {
+      "id": 21,
+      "question": "Which type of landing gear arrangement has one wheel in front and two main wheels behind?",
+      "options": ["Tricycle", "Taildragger", "Quad gear", "Single wheel"],
+      "answer": "Tricycle"
+    },
+    {
+      "id": 22,
+      "question": "Which aviation pioneer is credited with inventing the first successful airplane?",
+      "options": ["Charles Lindbergh", "Wright Brothers", "Amelia Earhart", "Howard Hughes"],
+      "answer": "Wright Brothers"
+    },
+    {
+      "id": 23,
+      "question": "What is the primary use of spoilers on a wing?",
+      "options": ["Increase lift", "Decrease lift and increase drag", "Stabilize yaw", "Control roll"],
+      "answer": "Decrease lift and increase drag"
+    },
+    {
+      "id": 24,
+      "question": "What does ILS stand for?",
+      "options": ["Instrument Landing System", "Integrated Lift System", "International Light Standards", "Internal Landing Signal"],
+      "answer": "Instrument Landing System"
+    },
+    {
+      "id": 25,
+      "question": "Which navigation system uses satellites to determine aircraft position?",
+      "options": ["VOR", "DME", "GPS", "ADF"],
+      "answer": "GPS"
+    },
+    {
+      "id": 26,
+      "question": "Which major international airport has the IATA code 'DXB'?",
+      "options": ["Doha", "Dubai", "Delhi", "Dallas"],
+      "answer": "Dubai"
+    },
+    {
+      "id": 27,
+      "question": "What is the largest passenger aircraft in the world?",
+      "options": ["Boeing 747-8", "Airbus A350", "Airbus A380", "Concorde"],
+      "answer": "Airbus A380"
+    },
+    {
+      "id": 28,
+      "question": "Which altitude is measured above mean sea level?",
+      "options": ["Absolute altitude", "Indicated altitude", "Pressure altitude", "True altitude"],
+      "answer": "True altitude"
+    },
+    {
+      "id": 29,
+      "question": "What does the acronym METAR refer to?",
+      "options": ["Meteorological Aerodrome Report", "Measurement Altitude Report", "Mechanical Air Regulation", "Meteor Alert"],
+      "answer": "Meteorological Aerodrome Report"
+    },
+    {
+      "id": 30,
+      "question": "What type of aircraft was the Lockheed SR-71 Blackbird?",
+      "options": ["Commercial jet", "Cargo plane", "Supersonic reconnaissance aircraft", "Fighter jet"],
+      "answer": "Supersonic reconnaissance aircraft"
+    },
+
+    {
+      "id": 31,
+      "question": "Which system in the aircraft controls pressurization?",
+      "options": ["Electrical system", "Pneumatic system", "Hydraulic system", "Environmental control system"],
+      "answer": "Environmental control system"
+    },
+    {
+      "id": 32,
+      "question": "Which aircraft manufacturer produces the A320 family?",
+      "options": ["Boeing", "Lockheed Martin", "Airbus", "Bombardier"],
+      "answer": "Airbus"
+    },
+    {
+      "id": 33,
+      "question": "What is 'mayday' used for in aviation?",
+      "options": ["Technical issue report", "Medical emergency", "Distress call", "Weather warning"],
+      "answer": "Distress call"
+    },
+    {
+      "id": 34,
+      "question": "Which direction are runway numbers based on?",
+      "options": ["Magnetic heading", "True heading", "Compass deviation", "Geographic North"],
+      "answer": "Magnetic heading"
+    },
+    {
+      "id": 35,
+      "question": "What does TCAS stand for?",
+      "options": ["Traffic Collision Avoidance System", "Throttle Control Adjustment System", "Turbine Cooling Airflow System", "Total Control Assistance Software"],
+      "answer": "Traffic Collision Avoidance System"
+    },
+    {
+      "id": 36,
+      "question": "What is the minimum safe altitude over congested areas?",
+      "options": ["500 feet", "1000 feet above highest obstacle", "1500 feet", "2000 feet"],
+      "answer": "1000 feet above highest obstacle"
+    },
+    {
+      "id": 37,
+      "question": "Which part of the aircraft reduces noise during landing?",
+      "options": ["Reverse thrust", "Spoilers", "Winglets", "Air brakes"],
+      "answer": "Reverse thrust"
+    },
+    {
+      "id": 38,
+      "question": "What is 'dead reckoning' in navigation?",
+      "options": ["Using GPS", "Using landmarks", "Using speed, time, and course to estimate position", "Using stars"],
+      "answer": "Using speed, time, and course to estimate position"
+    },
+    {
+      "id": 39,
+      "question": "Which U.S. president was a licensed pilot?",
+      "options": ["John F. Kennedy", "George W. Bush", "Dwight D. Eisenhower", "Ronald Reagan"],
+      "answer": "George W. Bush"
+    },
+    {
+      "id": 40,
+      "question": "Which fuel is most commonly used in jet aircraft?",
+      "options": ["Avgas 100LL", "Jet A-1", "Diesel", "Methanol"],
+      "answer": "Jet A-1"
+    },
+    {
+      "id": 41,
+      "question": "Which city is home to Heathrow Airport?",
+      "options": ["New York", "Paris", "London", "Tokyo"],
+      "answer": "London"
+    },
+    {
+      "id": 42,
+      "question": "Which aircraft was famously called the 'Jumbo Jet'?",
+      "options": ["Boeing 737", "Boeing 747", "Airbus A380", "Douglas DC-10"],
+      "answer": "Boeing 747"
+    },
+    {
+      "id": 43,
+      "question": "Which term refers to the imaginary line that runs from the nose to the tail of an aircraft?",
+      "options": ["Lateral axis", "Vertical axis", "Longitudinal axis", "Yaw axis"],
+      "answer": "Longitudinal axis"
+    },
+    {
+      "id": 44,
+      "question": "What is an aviation 'holding pattern'?",
+      "options": ["A parking area for aircraft", "A circling flight path around a waypoint", "A type of emergency landing", "An alternate route"],
+      "answer": "A circling flight path around a waypoint"
+    },
+    {
+      "id": 45,
+      "question": "Which pilot became the first to fly solo nonstop across the Atlantic in 1927?",
+      "options": ["Orville Wright", "Charles Lindbergh", "Amelia Earhart", "Howard Hughes"],
+      "answer": "Charles Lindbergh"
+    },
+    {
+      "id": 46,
+      "question": "Which is the busiest airport in the world by passenger traffic?",
+      "options": ["Heathrow (LHR)", "Atlanta Hartsfield-Jackson (ATL)", "Dubai (DXB)", "Los Angeles (LAX)"],
+      "answer": "Atlanta Hartsfield-Jackson (ATL)"
+    },
+    {
+      "id": 47,
+      "question": "What is the ICAO code for Los Angeles International Airport?",
+      "options": ["KLAX", "LAX", "LAX1", "LXIA"],
+      "answer": "KLAX"
+    },
+    {
+      "id": 48,
+      "question": "Which force pulls the aircraft downward?",
+      "options": ["Thrust", "Lift", "Gravity (Weight)", "Drag"],
+      "answer": "Gravity (Weight)"
+    },
+    {
+      "id": 49,
+      "question": "What is the main function of winglets on modern aircraft?",
+      "options": ["Increase thrust", "Reduce drag and improve fuel efficiency", "Stabilize roll", "Decrease lift"],
+      "answer": "Reduce drag and improve fuel efficiency"
+    },
+    {
+      "id": 50,
+      "question": "Which famous female pilot disappeared over the Pacific Ocean in 1937?",
+      "options": ["Bessie Coleman", "Harriet Quimby", "Amelia Earhart", "Jacqueline Cochran"],
+      "answer": "Amelia Earhart"
+    }
+  ]
+}
